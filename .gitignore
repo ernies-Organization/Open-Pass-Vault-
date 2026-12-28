@@ -1,0 +1,7 @@
+vault_data/
+auth/
+*.enc
+*.key
+.env
+__pycache__/
+*.pyc
